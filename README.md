@@ -32,27 +32,6 @@ This landing page serves **one purpose only**:
 
 ---
 
-## 🧪 Local Development
-
-```bash
-# install deps
-npm install
-
-# run dev server
-npm run dev
-
-# open browser
-http://localhost:3000
-```
-
----
-
-## 🔐 Environment Variables
-
-See `.env.example` for required environment variables.
-
----
-
 ## Author
 
 Built by [Chris Dabatos](https://x.com/RealChrisSean)
