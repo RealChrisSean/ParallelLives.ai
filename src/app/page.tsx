@@ -143,7 +143,7 @@ export default function Home() {
           <div className="mt-16 fade-in-delay-3">
             <div className="bg-zinc-900/50 border border-zinc-800 rounded-2xl p-4 max-w-2xl mx-auto">
               <img
-                src="/demonstrations.png"
+                src="/imgs/animation.gif"
                 alt="Parallel Lives decision tree preview"
                 className="rounded-lg w-full"
               />
